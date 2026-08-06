@@ -11,4 +11,4 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning Machine Learning, Retrieval-Augmented Generation (RAG), FastAPI.
 - 👯 I’m looking to collaborate on AI, Machine Learning, Full-Stack, and open-source projects with real-world impact.
 - 💬 Ask me about Python, Machine Learning, RAG, FastAPI, HTML/CSS/JavaScript.
-- 📫 How to reach me: **https://www.linkedin.com/in/malak-ahmad-issa**
+- 📫 How to reach me: **https://www.linkedin.com/in/malak-ahmad-issa | malakissa144@gmail.com**

@@ -24,5 +24,6 @@ Python, Machine Learning, RAG, LangChain, LLMs, Tool Calling, Hugging Face, and 
 ### 📫 Let's Connect
 - LinkedIn: https://www.linkedin.com/in/malak-ahmad-issa/
 - Email: malakissa144@gmail.com
+- Portfolio: https://malakissa144.github.io/main.html
 
 ⭐ Always learning, building, and growing in the world of AI!
